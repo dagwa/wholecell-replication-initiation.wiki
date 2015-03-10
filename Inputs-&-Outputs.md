@@ -1,1 +1,7 @@
-here will appear our I/O
+# Inputs
+
+| type | variable | notes |
+|------|----------|-------|
+|      |          |       |
+|      |          |       |
+|      |          |       |
