@@ -8,7 +8,7 @@
 
 &#x25a2; Can this module be split so everyone works on different SBML files, or will we all work on a single file?
 
-&#x25a2; Ask Chris Myers for iBioSim annotation scheme necessary to encode dist package features (sampling without replacement, etc.). How do we do random number without replacement? 
+&#x25a2; How do we do random number without replacement? 
 
 &#x25a2; Generate a module SED-ML file.
 
