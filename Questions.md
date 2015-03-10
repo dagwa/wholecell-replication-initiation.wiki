@@ -22,4 +22,4 @@
 
 &#x25a2; Who is doing global chromosome? 
 
-&#x25a3; Mike: send info about ‘distrib’ annotations in ibiosim and antimony 
+&#x25a3; Mike: send info about ‘distrib’ annotations in ibiosim and other tools 
