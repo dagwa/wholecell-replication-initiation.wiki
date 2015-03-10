@@ -50,7 +50,6 @@
 |                                              | ???    | ???           | ???             | ???                                                  |
 | Binding DnaA-ATO and DnaA-ADP                |        |               |                 |                                                      |
 |                                              |        |               | Chromosome      |                                                      |
-|                                              | double | V             | Geometry        | Volume of the cell                                   |
 |                                              | int    | DnaA-ATP_free | Protein Complex | Amount of free DnaA-ATP complex                      |
 |                                              | int    | DnaA-ADP_free | Protein Complex | Amount of free DnaA-ADP complex                      |
 | Cooperativity                                |        |               |                 |                                                      |
@@ -62,8 +61,6 @@
 | Reactivation of DnaA-ADP to DnaA-ATP         |        |               |                 |                                                      |
 |                                              | int    | DnaA-ATP_free | Protein Complex | Amount of free DnaA-ATP complex                      |
 |                                              | int    | DnaA-ADP_free | Protein Complex | Amount of free DnaA-ADP complex                      |
-|                                              | double | mass_membrane | Mass            | Mass of cell membrane                                |
-|                                              | double | V             | Geometry        | Volume of cell                                       |
 | Replication-dependent bound DnaA-ATP release |        |               |                 |                                                      |
 |                                              |        |               | Chromosome      |                                                      |
 |                                              | int    | DnaA-ATP_free | Protein Complex |                                                      |
