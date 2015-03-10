@@ -1,1 +1,0 @@
-here comesour table for inputs & outputs
