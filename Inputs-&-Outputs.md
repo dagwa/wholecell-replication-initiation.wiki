@@ -12,7 +12,7 @@
 |                                              | int    | Pi            | Metabolite      | Amount of phosphate                                  |
 |                                              | int    | DnaA-ADP_free | Protein Complex | Amount of free DnaA-ADP complex                      |
 |                                              | ???    | ???           | ???             | ???                                                  |
-| Binding DnaA-ATP and DnaA-ADP                |        |               |                 |                                                      |
+| Binding DnaA-ATO and DnaA-ADP                |        |               |                 |                                                      |
 |                                              |        |               | Chromosome      |                                                      |
 |                                              | double | V             | Geometry        | Volume of the cell                                   |
 |                                              | int    | DnaA-ATP_free | Protein Complex | Amount of free DnaA-ATP complex                      |
@@ -30,7 +30,8 @@
 |                                              | double | V             | Geometry        | Volume of cell                                       |
 | Replication-dependent bound DnaA-ATP release |        |               |                 |                                                      |
 |                                              |        |               | Chromosome      |                                                      |
-|                                              | int    | DnaA-ATP_free | Protein Complex |                                                      |
+|                                              | int    | DnaA-ATP_free | Protein Complex | Amount of free DnaA-ATP complex                      |
+
 
 
 
