@@ -16,7 +16,7 @@
 
 &#x25a2; How do we test our module? Obtain relevant data from paper and validate.
 
-&#x25a2; Which ontology should be used for annotating SBML model components? - SBO,ChEBI?
+&#x25a2; Which ontology should be used for annotating SBML model components? - SBO, ChEBI?
 
 &#x25a2; Can BioUML do SBML layout (not SBGN-ML, but rather SBML Layout)? How can we derive the appropriate SBGN maps? - CellDesigner/Vanted?
 
