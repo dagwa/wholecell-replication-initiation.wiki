@@ -10,9 +10,9 @@
 |                                              | int    | H2O           | Metabolite      | Amount of water                                      |
 |                                              | int    | H+            | Metabolite      | Amount of hydron                                     |
 |                                              | int    | Pi            | Metabolite      | Amount of phosphate                                  |
-|                                              | int    | DnaA-ADP_free | Protein Complex | Amount of free DnaA-ATP complex                      |
+|                                              | int    | DnaA-ADP_free | Protein Complex | Amount of free DnaA-ADP complex                      |
 |                                              | ???    | ???           | ???             | ???                                                  |
-| Binding DnaA-ATO and DnaA-ADP                |        |               |                 |                                                      |
+| Binding DnaA-ATP and DnaA-ADP                |        |               |                 |                                                      |
 |                                              |        |               | Chromosome      |                                                      |
 |                                              | double | V             | Geometry        | Volume of the cell                                   |
 |                                              | int    | DnaA-ATP_free | Protein Complex | Amount of free DnaA-ATP complex                      |
