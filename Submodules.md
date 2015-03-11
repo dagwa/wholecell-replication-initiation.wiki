@@ -52,10 +52,10 @@ R4 - binding situation (free / DnaA-Nmer-ATP bound / DnaA-Nmer-ADP bound)
 DnaA-1mer-ATP    
 
 ### Outputs
-R1 - binding situation (free / *DnaA-Nmer-ATP bound* / DnaA-Nmer-ADP bound)   
-R2 - binding situation (free / *DnaA-Nmer-ATP bound* / DnaA-Nmer-ADP bound)   
-R3 - binding situation (free / *DnaA-Nmer-ATP bound* / DnaA-Nmer-ADP bound)   
-R4 - binding situation (free / *DnaA-Nmer-ATP bound* / DnaA-Nmer-ADP bound)   
+R1 - binding situation (free / **DnaA-Nmer-ATP bound** / DnaA-Nmer-ADP bound)   
+R2 - binding situation (free / **DnaA-Nmer-ATP bound** / DnaA-Nmer-ADP bound)   
+R3 - binding situation (free / **DnaA-Nmer-ATP bound** / DnaA-Nmer-ADP bound)   
+R4 - binding situation (free / **DnaA-Nmer-ATP bound** / DnaA-Nmer-ADP bound)   
 
 ### Reactions    
 Rx(free) + DnaA-1mer-ATP -> Rx(DnaA-1mer-ATP)    
@@ -75,10 +75,10 @@ R4 - binding situation (free / DnaA-Nmer-ATP bound / DnaA-Nmer-ADP bound)
 DnaA-1mer-ADP    
 
 ### Outputs
-R1 - binding situation (free / DnaA-Nmer-ATP bound / *DnaA-Nmer-ADP bound*)   
-R2 - binding situation (free / DnaA-Nmer-ATP bound / *DnaA-Nmer-ADP bound*)   
-R3 - binding situation (free / DnaA-Nmer-ATP bound / *DnaA-Nmer-ADP bound*)   
-R4 - binding situation (free / DnaA-Nmer-ATP bound / *DnaA-Nmer-ADP bound*)   
+R1 - binding situation (free / DnaA-Nmer-ATP bound / **DnaA-Nmer-ADP bound**)   
+R2 - binding situation (free / DnaA-Nmer-ATP bound / **DnaA-Nmer-ADP bound**)   
+R3 - binding situation (free / DnaA-Nmer-ATP bound / **DnaA-Nmer-ADP bound**)   
+R4 - binding situation (free / DnaA-Nmer-ATP bound / **DnaA-Nmer-ADP bound**)   
 
 ### Reactions    
 Rx(free) + DnaA-1mer-ATP -> Rx(DnaA-1mer-ADP)    
