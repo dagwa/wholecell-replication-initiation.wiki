@@ -108,12 +108,20 @@ Stick to binding rules (check Supplements)
 ## M6: Reactivate free DnaA from free DnaA-ADPs (line 858)
 
 ### Inputs
+ATP
+DnaA-ADP (1mer)
+membrane mass
+cell volume
 
 ### Outputs
+ATP
+ADP
+DnaA-1mer-ATP
+DnaA-1mer-ADP
 
 ### Reactions
+DnaA-1mer-ADP + ATP -> DnaA-1mer-ATP + ADP
 
 ### Comments
 Deterministically reactivate free DnaA-ATP from free DnaA-ATP a rate
-        numFreeDnaAADP * (k_Regen * membraneConc) /
-                       (K_Regen_P4 + membraneConc)
+        "_numFreeDnaAADP * (k_Regen * membraneConc) / (K_Regen_P4 + membraneConc)_"
