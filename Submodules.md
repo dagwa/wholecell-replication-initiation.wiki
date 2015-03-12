@@ -113,7 +113,7 @@ i DnaA-1mer-ATP(chromosome) -> (i-x) DnaA-1mer-ATP(chromosome)
 j DnaA-1mer-ADP(chromosome) -> (j-y) DnaA-1mer-ADP(chromosome)    
 
 ### Comments
-1. Stochastically release bound DnaA-AxP monomers.    
+ Stochastically release bound DnaA-AxP monomers.    
     The R-sites are protected, if they have the same polymer length bound to it. DnaA-ADPs bound at the         
     R-sites are not considered when defining the polymer length (R-sites).
 
