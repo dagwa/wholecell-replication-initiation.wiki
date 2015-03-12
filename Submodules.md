@@ -85,4 +85,35 @@ Rx(free) + DnaA-1mer-ATP -> Rx(DnaA-1mer-ADP)
 Rx(DnaA-Nmer-ATP) + DnaA-1mer-ATP -> Rx(DnaA-(N+1)mer-ADP)
 
 ### Comments    
-Stick to binding rules (check Supplements)    
+Stick to binding rules (check Supplements)  
+
+## M5: Release DnaA-AxP (line 791)
+
+- missing now
+
+### Inputs
+
+### Outputs
+
+### Reactions
+
+### Comments
+1. Stochastically release bound DnaA-ATP monomers, and stochastically
+     depolymerize R1-4 boxes (except those which have polymer lengths equal to
+     the minimum of that over the R1-4 boxes) at rate kd1ATP
+2. Stochastically release bound DnaA-ADP with uniform probability (releaseDnaAAxP)
+     Stochastically release bound DnaA-ADP monomers, and stochastically
+     depolymerize R1-4 boxes at rate kd1ADP
+
+## M6: Reactivate free DnaA from free DnaA-ADPs (line 858)
+
+### Inputs
+
+### Outputs
+
+### Reactions
+
+### Comments
+Deterministically reactivate free DnaA-ATP from free DnaA-ATP a rate
+        numFreeDnaAADP * (k_Regen * membraneConc) /
+                       (K_Regen_P4 + membraneConc)
