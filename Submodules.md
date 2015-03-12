@@ -109,7 +109,7 @@ Stick to binding rules (check Supplements)
 
 ### Inputs
 ATP
-DnaA-ADP (1mer)
+DnaA-1mer-ADP
 membrane mass
 cell volume
 
