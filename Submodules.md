@@ -1,4 +1,4 @@
-## M1: ATP DNAa activation (line 536)    
+## M1: ATP DNAa activation (line 536)     
 Form DnaA-1mer-ATPs.
 
 ### Inputs     
@@ -108,10 +108,10 @@ Stick to binding rules (check Supplements)
 ## M6: Reactivate free DnaA from free DnaA-ADPs (line 858)
 
 ### Inputs    
-ATP   
-DnaA-1mer-ADP   
-membrane mass   
-cell volume
+ATP    
+DnaA-1mer-ADP    
+membrane mass    
+cell volume    
 
 ### Outputs   
 ATP   
