@@ -88,22 +88,34 @@ Rx(DnaA-Nmer-ATP) + DnaA-1mer-ATP -> Rx(DnaA-(N+1)mer-ADP)
 Stick to binding rules (check Supplements)  
 
 ## M5: Release DnaA-AxP (line 791)
-
-- missing now
+Release DnaA-1mer-AxP from the chromosome.
 
 ### Inputs
+R1 - binding situation (free / DnaA-Nmer-ATP bound / DnaA-Nmer-ADP bound)    
+R2 - binding situation (free / DnaA-Nmer-ATP bound / DnaA-Nmer-ADP bound)    
+R3 - binding situation (free / DnaA-Nmer-ATP bound / DnaA-Nmer-ADP bound)    
+R4 - binding situation (free / DnaA-Nmer-ATP bound / DnaA-Nmer-ADP bound)    
+Number of bound DnaA-1mer-ATP bound to whole chromosome (not R-sites)    
+Number of bound DnaA-1mer-ADP bound to whole chromosome (not R-sites)       
 
 ### Outputs
+R1 - binding situation (free / DnaA-Nmer-ATP bound / DnaA-Nmer-ADP bound)    
+R2 - binding situation (free / DnaA-Nmer-ATP bound / DnaA-Nmer-ADP bound)    
+R3 - binding situation (free / DnaA-Nmer-ATP bound / DnaA-Nmer-ADP bound)    
+R4 - binding situation (free / DnaA-Nmer-ATP bound / DnaA-Nmer-ADP bound)    
+Number of DnaA-1mer-ATP to be released from the chromosome (not R-sites)    
+Number of DnaA-1mer-ADP to be released from the chromosome (not R-sites)    
 
 ### Reactions
+Rx(DnaA-Nmer-ATP) -> Rx(DnaA-(N-1)mer-ATP + DnaA-1mer-ATP    
+Rx(DnaA-Nmer-ADP) -> Rx(DnaA-(N-1)mer-ADP + DnaA-1mer-ADP    
+i DnaA-1mer-ATP(chromosome) -> (i-x) DnaA-1mer-ATP(chromosome)    
+j DnaA-1mer-ADP(chromosome) -> (j-y) DnaA-1mer-ADP(chromosome)    
 
 ### Comments
-1. Stochastically release bound DnaA-ATP monomers, and stochastically
-     depolymerize R1-4 boxes (except those which have polymer lengths equal to
-     the minimum of that over the R1-4 boxes) at rate kd1ATP
-2. Stochastically release bound DnaA-ADP with uniform probability (releaseDnaAAxP)
-     Stochastically release bound DnaA-ADP monomers, and stochastically
-     depolymerize R1-4 boxes at rate kd1ADP
+1. Stochastically release bound DnaA-AxP monomers.    
+    The R-sites are protected, if they have the same polymer length bound to it. DnaA-ADPs bound at the         
+    R-sites are not considered when defining the polymer length (R-sites).
 
 ## M6: Reactivate free DnaA from free DnaA-ADPs (line 858)
 
