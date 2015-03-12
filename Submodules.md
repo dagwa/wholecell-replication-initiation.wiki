@@ -107,17 +107,17 @@ Stick to binding rules (check Supplements)
 
 ## M6: Reactivate free DnaA from free DnaA-ADPs (line 858)
 
-### Inputs
-ATP
-DnaA-1mer-ADP
-membrane mass
+### Inputs    
+ATP   
+DnaA-1mer-ADP   
+membrane mass   
 cell volume
 
-### Outputs
-ATP
-ADP
-DnaA-1mer-ATP
-DnaA-1mer-ADP
+### Outputs   
+ATP   
+ADP   
+DnaA-1mer-ATP   
+DnaA-1mer-ADP   
 
 ### Reactions
 DnaA-1mer-ADP + ATP -> DnaA-1mer-ATP + ADP
