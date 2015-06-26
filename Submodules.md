@@ -81,8 +81,8 @@ R3 - binding situation (free / DnaA-Nmer-ATP bound / **DnaA-Nmer-ADP bound**)
 R4 - binding situation (free / DnaA-Nmer-ATP bound / **DnaA-Nmer-ADP bound**)   
 
 ### Reactions    
-Rx(free) + DnaA-1mer-ATP -> Rx(DnaA-1mer-ADP)    
-Rx(DnaA-Nmer-ATP) + DnaA-1mer-ATP -> Rx(DnaA-(N+1)mer-ADP)
+Rx(free) + DnaA-1mer-ADP -> Rx(DnaA-1mer-ADP)    
+Rx(DnaA-Nmer-ATP) + DnaA-1mer-ADP -> Rx(DnaA-(N+1)mer-ADP)
 
 ### Comments    
 Stick to binding rules (check Supplements)  
